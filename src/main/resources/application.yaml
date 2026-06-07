@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: event_store_order_service
